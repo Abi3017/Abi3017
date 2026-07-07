@@ -1,6 +1,6 @@
 <div align="center">
 
-<svg viewBox="0 0 1200 400" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" width="100%">
+<svg viewBox="0 0 1200 380" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" width="100%">
   <defs>
     <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" style="stop-color:#0f0c29;stop-opacity:1">
@@ -40,16 +40,16 @@
       </stop>
     </linearGradient>
   </defs>
-  <rect width="1200" height="400" fill="url(#bgGradient)"/>
+  <rect width="1200" height="380" fill="url(#bgGradient)"/>
   <g id="particles" opacity="0.6">
     <circle cx="150" cy="80" r="3" fill="url(#particleGlow)">
       <animate attributeName="cx" values="150;180;150" dur="6s" repeatCount="indefinite"/>
       <animate attributeName="cy" values="80;120;80" dur="6s" repeatCount="indefinite"/>
       <animate attributeName="r" values="3;5;3" dur="6s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="1050" cy="320" r="2.5" fill="url(#particleGlow)">
+    <circle cx="1050" cy="300" r="2.5" fill="url(#particleGlow)">
       <animate attributeName="cx" values="1050;1020;1050" dur="7s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="320;280;320" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="300;260;300" dur="7s" repeatCount="indefinite"/>
       <animate attributeName="r" values="2.5;4;2.5" dur="7s" repeatCount="indefinite"/>
     </circle>
     <circle cx="600" cy="50" r="2" fill="url(#particleGlow)">
@@ -57,14 +57,14 @@
       <animate attributeName="cy" values="50;100;50" dur="5s" repeatCount="indefinite"/>
       <animate attributeName="r" values="2;3.5;2" dur="5s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="300" cy="300" r="2.5" fill="url(#particleGlow)">
+    <circle cx="300" cy="280" r="2.5" fill="url(#particleGlow)">
       <animate attributeName="cx" values="300;250;300" dur="8s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="300;260;300" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="280;240;280" dur="8s" repeatCount="indefinite"/>
       <animate attributeName="r" values="2.5;4;2.5" dur="8s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="900" cy="120" r="2" fill="url(#particleGlow)">
+    <circle cx="900" cy="100" r="2" fill="url(#particleGlow)">
       <animate attributeName="cx" values="900;950;900" dur="6.5s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="120;170;120" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="100;150;100" dur="6.5s" repeatCount="indefinite"/>
       <animate attributeName="r" values="2;3;2" dur="6.5s" repeatCount="indefinite"/>
     </circle>
   </g>
@@ -72,35 +72,35 @@
     <line x1="150" y1="80" x2="600" y2="50">
       <animate attributeName="stroke-opacity" values="0.1;0.3;0.1" dur="6s" repeatCount="indefinite"/>
     </line>
-    <line x1="600" y1="50" x2="900" y2="120">
+    <line x1="600" y1="50" x2="900" y2="100">
       <animate attributeName="stroke-opacity" values="0.1;0.3;0.1" dur="6s" repeatCount="indefinite"/>
     </line>
-    <line x1="900" y1="120" x2="1050" y2="320">
+    <line x1="900" y1="100" x2="1050" y2="300">
       <animate attributeName="stroke-opacity" values="0.1;0.3;0.1" dur="6s" repeatCount="indefinite"/>
     </line>
   </g>
-  <text x="600" y="140" font-family="'Courier New', monospace" font-size="72" font-weight="bold" text-anchor="middle" fill="url(#textGradient)" filter="url(#textGlow)" opacity="0">
+  <text x="600" y="130" font-family="'Courier New', monospace" font-size="68" font-weight="bold" text-anchor="middle" fill="url(#textGradient)" filter="url(#textGlow)" opacity="0">
     ABINAYA ELUMALAI
     <animate attributeName="opacity" values="0;1;1" dur="1.5s" fill="forwards"/>
   </text>
-  <text x="600" y="200" font-family="'Courier New', monospace" font-size="18" text-anchor="middle" fill="#C4B5FD" filter="url(#strongGlow)" opacity="0" letter-spacing="2">
-    AI &amp; Data Science Engineer | Machine Learning | Data Analytics
+  <text x="600" y="185" font-family="'Courier New', monospace" font-size="16" text-anchor="middle" fill="#C4B5FD" filter="url(#strongGlow)" opacity="0" letter-spacing="1">
+    AI Engineer • Full Stack Developer • ML Engineer • Data Analytics
     <animate attributeName="opacity" values="0;0.9;0.9" dur="2s" begin="0.3s" fill="forwards"/>
   </text>
-  <line x1="200" y1="230" x2="200" y2="230" stroke="url(#textGradient)" stroke-width="3" opacity="0">
+  <line x1="200" y1="210" x2="200" y2="210" stroke="url(#textGradient)" stroke-width="3" opacity="0">
     <animate attributeName="x2" values="200;1000;1000" dur="1.5s" begin="0.8s" fill="forwards"/>
     <animate attributeName="opacity" values="0;1;0.6" dur="1.5s" begin="0.8s" fill="forwards"/>
   </line>
-  <g id="dots" opacity="0" font-family="'Courier New', monospace" font-size="28" fill="#8B5CF6" filter="url(#textGlow)">
-    <text x="1050" y="270" opacity="0">
+  <g id="dots" opacity="0" font-family="'Courier New', monospace" font-size="24" fill="#8B5CF6" filter="url(#textGlow)">
+    <text x="1040" y="250" opacity="0">
       •
       <animate attributeName="opacity" values="0;1;0" dur="1.5s" repeatCount="indefinite"/>
     </text>
-    <text x="1080" y="270" opacity="0">
+    <text x="1065" y="250" opacity="0">
       •
       <animate attributeName="opacity" values="0;1;0" dur="1.5s" begin="0.3s" repeatCount="indefinite"/>
     </text>
-    <text x="1110" y="270" opacity="0">
+    <text x="1090" y="250" opacity="0">
       •
       <animate attributeName="opacity" values="0;1;0" dur="1.5s" begin="0.6s" repeatCount="indefinite"/>
     </text>
@@ -111,17 +111,17 @@
     <line x1="20" y1="20" x2="20" y2="60"/>
     <line x1="1180" y1="20" x2="1140" y2="20"/>
     <line x1="1180" y1="20" x2="1180" y2="60"/>
-    <line x1="20" y1="380" x2="60" y2="380"/>
-    <line x1="20" y1="380" x2="20" y2="340"/>
-    <line x1="1180" y1="380" x2="1140" y2="380"/>
-    <line x1="1180" y1="380" x2="1180" y2="340"/>
+    <line x1="20" y1="360" x2="60" y2="360"/>
+    <line x1="20" y1="360" x2="20" y2="320"/>
+    <line x1="1180" y1="360" x2="1140" y2="360"/>
+    <line x1="1180" y1="360" x2="1180" y2="320"/>
     <animate attributeName="opacity" values="0;0.5;0.5" dur="2s" begin="1.2s" fill="forwards"/>
   </g>
 </svg>
 
 <br/>
 
-<a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=900&lines=Turning+Raw+Data+Into+Actionable+Insights;Building+CareerAI+-+AI+Job+Search+%26+Auto-Apply;Machine+Learning+%7C+Generative+AI+%7C+Data+Analytics;Exploring+the+Intersection+of+AI+%26+Real-World+Impact" alt="Typing SVG"/>
+<a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=900&lines=Turning+Raw+Data+Into+Actionable+Insights;Building+CareerAI+-+AI+Job+Automation+Platform;Machine+Learning+%7C+Generative+AI+%7C+Data+Analytics;Exploring+the+Intersection+of+AI+%26+Real-World+Impact" alt="Typing SVG"/>
 
 <br/><br/>
 
@@ -131,32 +131,12 @@
 
 <br/><br/>
 
-<table>
-<tr>
-<td align="center">
-<a href="https://linkedin.com/in/abinaya-elumalai-a0b3b81b5/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-</td>
-<td align="center">
-<a href="mailto:abinayae380@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-</td>
-<td align="center">
-<a href="https://github.com/Abi3017">
-<img src="https://img.shields.io/badge/Portfolio-5b21b6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</td>
-<td align="center">
-<a href="https://github.com/Abi3017">
-<img src="https://img.shields.io/badge/Resume-8B5CF6?style=for-the-badge&logo=readdotcv&logoColor=white"/>
-</a>
-</td>
-</tr>
-</table>
+<a href="https://linkedin.com/in/abinaya-elumalai-a0b3b81b5/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:abinayae380@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/Abi3017"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://github.com/Abi3017"><img src="https://img.shields.io/badge/RESUME-5b21b6?style=for-the-badge&logo=readdotcv&logoColor=white"/></a>
 
-<br/>
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=Abi3017&label=PROFILE+VIEWS&color=5b21b6&style=for-the-badge"/>
 <img src="https://img.shields.io/github/followers/Abi3017?label=FOLLOWERS&style=for-the-badge&color=5b21b6&labelColor=0f0c29"/>
@@ -181,6 +161,7 @@
 name: Abinaya Elumalai
 role:
   - AI & Data Science Engineer
+  - Full Stack Developer
   - Machine Learning Engineer
   - Data Analyst
 
@@ -192,20 +173,21 @@ status: Open to Work
 
 core_focus:
   - Generative AI & Large Language Models
-  - Retrieval-Augmented Generation (RAG)
-  - Agentic AI & MCP Architectures
   - Full-Stack AI Product Development
+  - Data Analytics & ML Pipelines
+  - Browser Automation & Web Scraping
 
 philosophy:
   "Transform raw data into insights,
-   and insights into real-world impact."
+   build systems that scale,
+   and create real-world impact."
 ```
 
 </td>
 </tr>
 </table>
 
-I'm a Computer Science Engineering graduate with expertise in **AI, Machine Learning, and Data Analytics**. I build intelligent, data-driven solutions using Python, SQL, and modern AI frameworks — from e-commerce analytics to accessibility systems. My focus is on creating products that matter: automating tedious workflows, surfacing insights from data, and building tools that genuinely improve lives.
+I'm a Computer Science Engineering graduate with deep expertise in **AI, Machine Learning, Data Analytics, and Full-Stack Development**. I design and ship AI-native software — from autonomous job-application agents with browser automation, to AI-powered financial platforms. I care about clean architecture, production-grade code, and systems that survive real-world chaos.
 
 ---
 
@@ -216,13 +198,13 @@ I'm a Computer Science Engineering graduate with expertise in **AI, Machine Lear
 <td width="25%" align="center" valign="top">
 
 <h3>✨ Generative AI & LLMs</h3>
-<p><sub>RAG pipelines • Agentic AI • Prompt Engineering</sub></p>
+<p><sub>RAG • Prompt Engineering • LLM APIs</sub></p>
 
 </td>
 <td width="25%" align="center" valign="top">
 
 <h3>📊 Data Analytics</h3>
-<p><sub>Power BI • Tableau • Python Analytics</sub></p>
+<p><sub>Power BI • SQL • Python Analytics</sub></p>
 
 </td>
 <td width="25%" align="center" valign="top">
@@ -234,7 +216,7 @@ I'm a Computer Science Engineering graduate with expertise in **AI, Machine Lear
 <td width="25%" align="center" valign="top">
 
 <h3>🚀 Full Stack Products</h3>
-<p><sub>FastAPI • React • AI-Powered Platforms</sub></p>
+<p><sub>FastAPI • React • Multi-User Systems</sub></p>
 
 </td>
 </tr>
@@ -250,18 +232,18 @@ I'm a Computer Science Engineering graduate with expertise in **AI, Machine Lear
 
 ### 🔬 Machine Learning
 - Classification & Prediction Models
-- Scikit-Learn Pipelines
-- Feature Engineering & Optimization
-- Hyperparameter Tuning
+- Scikit-Learn & XGBoost Pipelines
+- Feature Engineering & Selection
+- Hyperparameter Optimization
 
 </td>
 <td width="33%" valign="top">
 
-### 🧬 Deep Learning & Neural Networks
-- TensorFlow & PyTorch
-- Convolutional & Recurrent Networks
-- Transfer Learning
-- Model Evaluation & Optimization
+### 🧬 Deep Learning & NLP
+- TensorFlow & PyTorch Architectures
+- Neural Network Design
+- Text Preprocessing & NLP
+- Sentiment Analysis & Classification
 
 </td>
 <td width="33%" valign="top">
@@ -270,36 +252,36 @@ I'm a Computer Science Engineering graduate with expertise in **AI, Machine Lear
 - OpenAI & Gemini API Integration
 - LangChain Pipelines
 - Retrieval-Augmented Generation (RAG)
-- Agentic AI & MCP Frameworks
+- Prompt Engineering & Optimization
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 
-### 📚 Natural Language Processing
-- Text Preprocessing & Tokenization
-- TF-IDF & Word Embeddings
-- Sentiment Analysis
-- Text Classification
-
-</td>
-<td width="33%" valign="top">
-
-### 📊 Data Analytics & Visualization
+### 📊 Data Analytics & BI
 - Power BI Dashboard Design
-- Tableau Visualizations
+- SQL Query Optimization
 - Statistical Analysis
-- Business Intelligence
+- Business Intelligence & Reporting
 
 </td>
 <td width="33%" valign="top">
 
 ### 🗄️ Data Engineering & Databases
-- SQL Query Optimization
-- Vector Database Management
 - Database Design & Normalization
+- Vector Database Management
 - Data Pipeline Architecture
+- ETL & Data Transformation
+
+</td>
+<td width="33%" valign="top">
+
+### 🤖 Automation & Web Scraping
+- Playwright & Selenium
+- Multi-Platform Web Automation
+- Browser Session Management
+- Intelligent Data Extraction
 
 </td>
 </tr>
@@ -311,7 +293,7 @@ I'm a Computer Science Engineering graduate with expertise in **AI, Machine Lear
 
 <div align="center">
 
-**Programming Languages**
+**Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
@@ -332,24 +314,23 @@ I'm a Computer Science Engineering graduate with expertise in **AI, Machine Lear
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-1C3C3C?style=flat-square)
 
-**Databases**
+**Databases & Backends**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-13AA52?style=flat-square&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-**Frameworks & Tools**
-
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+**Frontend & Full Stack**
+
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-**Browser Automation & Scraping**
+**Automation & Web Tools**
 
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
@@ -364,40 +345,45 @@ I'm a Computer Science Engineering graduate with expertise in **AI, Machine Lear
 
 ### 🤖 AI-Powered Multi-Platform Job Search & Auto-Apply System
 
-**STATUS**: Active Development | **TYPE**: Full Stack AI Platform
+**STATUS**: Active Development | **TYPE**: Full Stack AI SaaS Platform
 
 </div>
 
-CareerAI is an intelligent career automation platform that aggregates job listings from multiple platforms, analyzes your resume with AI, and autonomously applies to matching roles. It combines LLMs for intelligent matching, browser automation for reliable applications, and a React dashboard for full visibility into your job search.
+CareerAI is a production-grade, multi-user platform that unifies resume intelligence with autonomous job-application automation. It parses and analyzes resumes against ATS systems, recommends matching roles using an AI matching engine, and applies to jobs autonomously through a custom-built, per-user browser automation layer with concurrent execution.
 
 **System Architecture**
 
 ```
 ┌──────────────────────────────────────────────────────────────────┐
 │                   REACT + TYPESCRIPT FRONTEND                    │
-│         Job Discovery • Resume Analysis • Application Tracker     │
+│         Job Search • Resume Analysis • Application Tracker        │
 └────────────────────────────┬─────────────────────────────────────┘
                               │ REST API
 ┌────────────────────────────▼─────────────────────────────────────┐
 │                       FASTAPI BACKEND                            │
-│       Resume Parsing • Job Aggregation • Intelligent Matching    │
+│   Resume Parsing • Job Aggregation • AI Matching • Apply Logic   │
 └────┬──────────────────┬──────────────────────┬──────────────────┘
      │                  │                       │
 ┌────▼────────┐  ┌──────▼─────────┐  ┌────────▼─────────┐
-│  LLM ENGINE  │  │ AUTOMATION     │  │ DATA LAYER       │
-│  OpenAI      │  │ Selenium       │  │ PostgreSQL       │
-│  Gemini      │  │ Playwright     │  │ Vector DB        │
-│  LangChain   │  │ Multi-Platform │  │ Job Queue        │
+│  LLM ENGINE  │  │  AUTOMATION     │  │  DATA LAYER      │
+│  OpenAI      │  │  Playwright     │  │  SQLAlchemy      │
+│  Gemini      │  │  ThreadPool     │  │  PostgreSQL      │
+│  LangChain   │  │  Multi-Platform │  │  SQLite (dev)    │
 └──────────────┘  └────────────────┘  └──────────────────┘
 ```
 
 **Core Features**
 
-| | | |
-|---|---|---|
-| ✅ **Multi-Platform Aggregation** | ✅ **AI Resume Analysis** | ✅ **ATS Compatibility Scoring** |
-| ✅ **Resume Optimization** | ✅ **Personalized Job Matching** | ✅ **Autonomous Application** |
-| ✅ **Skill-Based Recommendations** | ✅ **Vector Search** | ✅ **Application Tracking** |
+| Feature | Description |
+|---------|-------------|
+| **Multi-Platform Aggregation** | LinkedIn, Indeed, Naukri job scraping with intelligent deduplication |
+| **AI Resume Analysis** | Gemini-powered resume parsing & skill extraction |
+| **ATS Compatibility Scoring** | Two-stage verification with complexity classification |
+| **Resume Optimization** | AI-driven suggestions for ATS alignment |
+| **Personalized Job Matching** | Vector-based semantic matching of jobs to skills |
+| **Autonomous Applications** | Browser automation with multi-platform ATS support |
+| **Application Tracking** | Real-time status monitoring & analytics dashboard |
+| **Multi-User Architecture** | Per-user browser profiles & concurrent execution |
 
 **Technology Stack**
 
@@ -405,13 +391,13 @@ CareerAI is an intelligent career automation platform that aggregates job listin
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React_Frontend-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 
 <div align="center">
 
-[⭐ View on GitHub](https://github.com/Abi3017/carrier-ai) · [📖 Project Wiki](https://github.com/Abi3017/carrier-ai/wiki)
+[⭐ View on GitHub](https://github.com/Abi3017/carrier-ai)
 
 </div>
 
@@ -421,11 +407,9 @@ CareerAI is an intelligent career automation platform that aggregates job listin
 
 ### 💰 Money Lix — AI-Powered Personal Finance Platform
 
-**Multi-Business Financial Management with AI Insights**
+An intelligent financial dashboard for freelancers and creators. Tracks income, expenses, and investments across multiple businesses with AI-driven financial insights and investment recommendations. Features secure JWT authentication, cloud-based data management, and interactive Power BI dashboards.
 
-An intelligent financial dashboard for freelancers and creators. Tracks income, expenses, and investments across multiple businesses with AI-driven insights and recommendations.
-
-**Key Features**: Multi-business income/expense tracking • AI-powered financial insights • Investment recommendations • Secure JWT authentication • Cloud-based data management • Real-time dashboards
+**Key Features**: Multi-business tracking • AI-powered insights • Investment recommendations • Real-time dashboards • JWT authentication
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
@@ -436,11 +420,9 @@ An intelligent financial dashboard for freelancers and creators. Tracks income, 
 
 ### 📰 Fake News Detection — NLP-Based Classification
 
-**Machine Learning Classifier for News Authenticity**
+An end-to-end NLP pipeline that classifies news articles as real or fake using advanced text preprocessing, feature extraction, and multi-metric model evaluation. Implements TF-IDF vectorization and Bag of Words with Scikit-Learn classifiers.
 
-An end-to-end NLP pipeline that classifies news articles as real or fake using text preprocessing, feature extraction, and multi-metric evaluation.
-
-**Key Features**: Text preprocessing & tokenization • TF-IDF vectorization • Bag of Words • Multi-metric evaluation (Accuracy, Precision, Recall, F1)
+**Key Features**: Text preprocessing • TF-IDF vectorization • Multi-metric evaluation (Accuracy, Precision, Recall, F1) • Feature engineering
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
@@ -477,20 +459,44 @@ An end-to-end NLP pipeline that classifies news articles as real or fake using t
 
 ---
 
-## 🏆 Achievements & Timeline
+## 🧭 Experience & Timeline
+
+```
+2022 ●─────────────────────────────────────────────────────────
+     │ B.E. Computer Science & Engineering — Begins
+     │ Madha Engineering College, Chennai
+     │
+2024 ●─────────────────────────────────────────────────────────
+     │ Academic Projects & Coursework
+     │ NLP Fake News Classifier, VR Navigation System,
+     │ Cloud File Storage Platform
+     │
+2025 ●─────────────────────────────────────────────────────────
+     │ CareerAI Development — Principal Architect
+     │ Designed & shipped full-stack multi-user AI SaaS platform
+     │ FastAPI backend, React frontend, Playwright automation
+     │
+2026 ●─────────────────────────────────────────────────────────
+     │ Final-Year B.E. Student — CSE (CGPA: 8.12)
+     │ Graduating July 2026 • Actively interviewing
+     ▼
+```
+
+---
+
+## 🏆 Achievements
 
 <table width="100%">
-<tr><td width="5%" align="center">🎓</td><td><b>B.E. Computer Science & Engineering</b> — Madha Engineering College, Chennai (CGPA: 8.12)</td></tr>
-<tr><td align="center">🏗️</td><td><b>CareerAI</b> — AI-powered multi-platform job search & auto-apply system with LLM matching and browser automation</td></tr>
-<tr><td align="center">💰</td><td><b>Money Lix</b> — AI-driven personal finance platform with real-time dashboards and investment recommendations</td></tr>
-<tr><td align="center">📰</td><td><b>Fake News Detection</b> — NLP classifier with multi-metric evaluation and text preprocessing pipeline</td></tr>
-<tr><td align="center">🧪</td><td><b>ML Internship at GradTwin</b> — Built classification & prediction models with data preprocessing and feature engineering</td></tr>
+<tr><td width="10%" align="center">🎓</td><td><b>B.E. Computer Science & Engineering</b> — Madha Engineering College, Chennai (CGPA: 8.12)</td></tr>
+<tr><td align="center">🏗️</td><td><b>CareerAI</b> — Built production-grade AI SaaS with LLM matching, multi-platform scraping, and browser automation</td></tr>
+<tr><td align="center">💰</td><td><b>Money Lix</b> — AI-driven personal finance platform with real-time dashboards and ML insights</td></tr>
+<tr><td align="center">📰</td><td><b>Fake News Detection</b> — NLP classifier with multi-metric evaluation and feature engineering</td></tr>
 <tr><td align="center">📚</td><td><b>6+ Certifications</b> — IBM, Google, Microsoft, Forage in Data Analytics, SQL, Power BI, and AI</td></tr>
 </table>
 
 ---
 
-## 🎓 Certifications & Training
+## 🎓 Certifications
 
 <div align="center">
 
@@ -511,9 +517,9 @@ An end-to-end NLP pipeline that classifies news articles as real or fake using t
 
 <div align="center">
 
-> **"Turn raw data into insights, and insights into real-world impact."**
+> **"Transform raw data into insights, build systems that scale, and create real-world impact."**
 
-I build to solve problems that matter. Every model, every dashboard, every automation is designed with one goal: help someone make a better decision, faster.
+I engineer for reliability, maintainability, and impact. Root-cause debugging over patches, clean architecture over clever shortcuts, and production-grade code that survives the real world.
 
 </div>
 
@@ -537,6 +543,6 @@ I build to solve problems that matter. Every model, every dashboard, every autom
 
 <div align="center">
 
-*Last updated: July 2026*
+*Last updated: July 2026 • Graduating: July 2026*
 
 </div>
