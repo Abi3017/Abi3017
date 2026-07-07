@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,25:302b63,50:5b21b6,75:302b63,100:24243e&height=320&section=header&text=ABINAYA%20ELUMALAI&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Data%20Science%20Engineer%20•%20Machine%20Learning%20•%20Data%20Analytics&descAlignY=55&descSize=18&descColor=C4B5FD" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,20:1a1140,40:5b21b6,60:7c3aed,80:1a1140,100:0f0c29&height=340&section=header&text=ABINAYA%20ELUMALAI&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=AI%20%26%20Data%20Science%20Engineer%20%7C%20Machine%20Learning%20%7C%20Data%20Analytics&descAlignY=52&descSize=18&descColor=D8B4FE" width="100%"/>
 
 <br/>
 
@@ -504,4 +504,4 @@ I believe good AI isn't just accurate — it's useful. Every model I build and e
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,25:302b63,50:5b21b6,75:302b63,100:24243e&height=180&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,20:1a1140,40:5b21b6,60:7c3aed,80:1a1140,100:0f0c29&height=180&section=footer"/>
