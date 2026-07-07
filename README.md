@@ -1,14 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,20:1a1140,40:5b21b6,60:7c3aed,80:1a1140,100:0f0c29&height=340&section=header&text=ABINAYA%20ELUMALAI&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=AI%20%26%20Data%20Science%20Engineer%20%7C%20Machine%20Learning%20%7C%20Data%20Analytics&descAlignY=52&descSize=18&descColor=D8B4FE" width="100%"/>
+![ABINAYA ELUMALAI - AI & Data Science Engineer](./hero-banner.svg)
 
 <br/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=900&color=C4B5FD&center=true&vCenter=true&width=900&lines=Turning+Raw+Data+Into+Actionable+Insights;Building+CareerAI+-+AI+Job+Search+%26+Auto-Apply+System;Machine+Learning+%7C+Generative+AI+%7C+Data+Analytics;Exploring+the+Intersection+of+AI+%26+Real-World+Impact" alt="Typing SVG"/>
-</a>
+<a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=900&lines=Turning+Raw+Data+Into+Actionable+Insights;Building+CareerAI+-+AI+Job+Search+%26+Auto-Apply;Machine+Learning+%7C+Generative+AI+%7C+Data+Analytics;Exploring+the+Intersection+of+AI+%26+Real-World+Impact" alt="Typing SVG"/>
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/📍_CHENNAI,_INDIA-0f0c29?style=for-the-badge&labelColor=5b21b6&color=0f0c29"/>
 <img src="https://img.shields.io/badge/🎓_B.E._COMPUTER_SCIENCE_ENGINEERING-0f0c29?style=for-the-badge&labelColor=5b21b6&color=0f0c29"/>
@@ -16,12 +14,32 @@
 
 <br/><br/>
 
-<a href="https://github.com/Abi3017"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:abinayae380@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/Abi3017"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://github.com/Abi3017"><img src="https://img.shields.io/badge/RESUME-5b21b6?style=for-the-badge&logo=readdotcv&logoColor=white"/></a>
+<table>
+<tr>
+<td align="center">
+<a href="https://linkedin.com/in/abinaya-elumalai-a0b3b81b5/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+</td>
+<td align="center">
+<a href="mailto:abinayae380@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+</td>
+<td align="center">
+<a href="https://github.com/Abi3017">
+<img src="https://img.shields.io/badge/Portfolio-5b21b6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</td>
+<td align="center">
+<a href="https://github.com/Abi3017">
+<img src="https://img.shields.io/badge/Resume-8B5CF6?style=for-the-badge&logo=readdotcv&logoColor=white"/>
+</a>
+</td>
+</tr>
+</table>
 
-<br/><br/>
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=Abi3017&label=PROFILE+VIEWS&color=5b21b6&style=for-the-badge"/>
 <img src="https://img.shields.io/github/followers/Abi3017?label=FOLLOWERS&style=for-the-badge&color=5b21b6&labelColor=0f0c29"/>
@@ -29,11 +47,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=auto&height=60&section=footer&animation=twinkling"/>
-
-<!-- ============================================ -->
-<!-- ABOUT / PROFILE SUMMARY -->
-<!-- ============================================ -->
+---
 
 ## 🪐 Profile Summary
 
@@ -52,35 +66,31 @@ role:
   - AI & Data Science Engineer
   - Machine Learning Engineer
   - Data Analyst
+
 education: B.E. Computer Science & Engineering
 institution: Madha Engineering College, Chennai
-cgpa: 8.12
+cgpa: 8.12 / 10.0
 location: Chennai, India
 status: Open to Work
 
-focus:
-  - Generative AI & LLMs
-  - RAG & Agentic AI
-  - Data Analytics & Visualization
+core_focus:
+  - Generative AI & Large Language Models
+  - Retrieval-Augmented Generation (RAG)
+  - Agentic AI & MCP Architectures
+  - Full-Stack AI Product Development
 
-flagship_project: CareerAI
-
-philosophy: >
-  Turn raw data into insights,
-  and insights into real-world impact.
+philosophy:
+  "Transform raw data into insights,
+   and insights into real-world impact."
 ```
 
 </td>
 </tr>
 </table>
 
-I'm a motivated Computer Science Engineering student with a strong foundation in **Data Science, AI, and Machine Learning**. I build analytical and AI-driven solutions using Python, SQL, and Power BI — from e-commerce analytics to accessibility systems for visually impaired users. I'm passionate about transforming raw data into actionable insights and exploring where AI meets real-world impact.
+I'm a Computer Science Engineering graduate with expertise in **AI, Machine Learning, and Data Analytics**. I build intelligent, data-driven solutions using Python, SQL, and modern AI frameworks — from e-commerce analytics to accessibility systems. My focus is on creating products that matter: automating tedious workflows, surfacing insights from data, and building tools that genuinely improve lives.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:5b21b6,100:24243e&height=3&width=100%"/>
-
-<!-- ============================================ -->
-<!-- CURRENT FOCUS -->
-<!-- ============================================ -->
+---
 
 ## ⚡ Current Focus
 
@@ -88,40 +98,32 @@ I'm a motivated Computer Science Engineering student with a strong foundation in
 <tr>
 <td width="25%" align="center" valign="top">
 
-<h3>✨</h3>
-<b>Generative AI & LLMs</b>
-<br/><sub>RAG pipelines & agentic AI systems</sub>
+<h3>✨ Generative AI & LLMs</h3>
+<p><sub>RAG pipelines • Agentic AI • Prompt Engineering</sub></p>
 
 </td>
 <td width="25%" align="center" valign="top">
 
-<h3>📊</h3>
-<b>Data Analytics</b>
-<br/><sub>Power BI & Tableau dashboards</sub>
+<h3>📊 Data Analytics</h3>
+<p><sub>Power BI • Tableau • Python Analytics</sub></p>
 
 </td>
 <td width="25%" align="center" valign="top">
 
-<h3>🧠</h3>
-<b>Machine Learning</b>
-<br/><sub>Classification, prediction & NLP models</sub>
+<h3>🧠 Machine Learning</h3>
+<p><sub>Classification • NLP • Deep Learning</sub></p>
 
 </td>
 <td width="25%" align="center" valign="top">
 
-<h3>🚀</h3>
-<b>Full Stack AI Products</b>
-<br/><sub>FastAPI + React AI-powered platforms</sub>
+<h3>🚀 Full Stack Products</h3>
+<p><sub>FastAPI • React • AI-Powered Platforms</sub></p>
 
 </td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:5b21b6,100:24243e&height=3&width=100%"/>
-
-<!-- ============================================ -->
-<!-- AI & DATA EXPERTISE -->
-<!-- ============================================ -->
+---
 
 ## 🧠 AI & Data Expertise
 
@@ -130,332 +132,263 @@ I'm a motivated Computer Science Engineering student with a strong foundation in
 <td width="33%" valign="top">
 
 ### 🔬 Machine Learning
-- Classification & Prediction
-- Scikit-Learn Model Pipelines
+- Classification & Prediction Models
+- Scikit-Learn Pipelines
 - Feature Engineering & Optimization
+- Hyperparameter Tuning
 
 </td>
 <td width="33%" valign="top">
 
-### 🧬 Deep Learning
+### 🧬 Deep Learning & Neural Networks
 - TensorFlow & PyTorch
-- Neural Network Design
-- Model Training & Evaluation
+- Convolutional & Recurrent Networks
+- Transfer Learning
+- Model Evaluation & Optimization
 
 </td>
 <td width="33%" valign="top">
 
-### ✨ Generative AI
-- LLMs & OpenAI / Gemini API
-- RAG (Retrieval-Augmented Generation)
-- Agentic AI & MCP
+### ✨ Generative AI & LLMs
+- OpenAI & Gemini API Integration
+- LangChain Pipelines
+- Retrieval-Augmented Generation (RAG)
+- Agentic AI & MCP Frameworks
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 
-### 📚 NLP
-- Text Preprocessing & Feature Extraction
-- TF-IDF & Bag of Words
-- LangChain Pipelines
+### 📚 Natural Language Processing
+- Text Preprocessing & Tokenization
+- TF-IDF & Word Embeddings
+- Sentiment Analysis
+- Text Classification
 
 </td>
 <td width="33%" valign="top">
 
-### 📊 Data Analytics
-- Power BI & Tableau
-- Excel & Matplotlib / Seaborn
-- Business Insight Dashboards
+### 📊 Data Analytics & Visualization
+- Power BI Dashboard Design
+- Tableau Visualizations
+- Statistical Analysis
+- Business Intelligence
 
 </td>
 <td width="33%" valign="top">
 
-### 🗄️ Data Engineering
-- SQL Query Design
-- Vector Databases
-- MySQL · PostgreSQL · MongoDB · SQLite
+### 🗄️ Data Engineering & Databases
+- SQL Query Optimization
+- Vector Database Management
+- Database Design & Normalization
+- Data Pipeline Architecture
 
 </td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:5b21b6,100:24243e&height=3&width=100%"/>
-
-<!-- ============================================ -->
-<!-- TECH STACK -->
-<!-- ============================================ -->
+---
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-**Languages**
-<br/><img src="https://skillicons.dev/icons?i=python,c,typescript&theme=dark"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+**Programming Languages**
 
-**AI / ML Frameworks & Libraries**
-<br/><img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,pandas,opencv&theme=dark"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
 
-**Data Analytics & Visualization**
-<br/><img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Seaborn-1c3c3c?style=for-the-badge"/>
+**AI & ML Frameworks**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+
+**Data Processing & Visualization**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 
 **Databases**
-<br/><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite&theme=dark"/>
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-13AA52?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 **Frameworks & Tools**
-<br/><img src="https://skillicons.dev/icons?i=react,typescript,nodejs&theme=dark"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://skillicons.dev/icons?i=git,github,docker&theme=dark"/>
-<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Browser Automation & Scraping**
+
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:5b21b6,100:24243e&height=3&width=100%"/>
-
-<!-- ============================================ -->
-<!-- FEATURED PROJECT — CAREERAI -->
-<!-- ============================================ -->
+---
 
 ## 🌟 Featured Project — CareerAI
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=egg&color=gradient&customColorList=6,11,20&height=140&text=CareerAI&fontSize=42&fontColor=ffffff&desc=AI-Powered%20Multi-Platform%20Job%20Search%2C%20Resume%20Analysis%20%26%20Auto-Apply%20System&descAlignY=75&descSize=13&animation=twinkling" width="100%"/>
 
-<img src="https://img.shields.io/badge/STATUS-ACTIVE_DEVELOPMENT-10B981?style=for-the-badge&labelColor=0f0c29"/>
-<img src="https://img.shields.io/badge/TYPE-FULL_STACK_AI_PLATFORM-5b21b6?style=for-the-badge&labelColor=0f0c29"/>
+### 🤖 AI-Powered Multi-Platform Job Search & Auto-Apply System
+
+**STATUS**: Active Development | **TYPE**: Full Stack AI Platform
+
 </div>
 
-<br/>
-
-CareerAI is an AI-powered career assistant that aggregates job listings from multiple platforms, analyzes resumes, and recommends roles based on skills, experience, and career goals. It automates job application workflows end-to-end with resume optimization, ATS compatibility checks, and personalized job matching to improve application success.
+CareerAI is an intelligent career automation platform that aggregates job listings from multiple platforms, analyzes your resume with AI, and autonomously applies to matching roles. It combines LLMs for intelligent matching, browser automation for reliable applications, and a React dashboard for full visibility into your job search.
 
 **System Architecture**
 
 ```
 ┌──────────────────────────────────────────────────────────────────┐
-│                       REACT.JS + TYPESCRIPT UI                   │
-│         Job Search · Resume Analysis · Application Tracker       │
-└───────────────────────────────┬────────────────────────────────┘
-                                 │ REST API
-┌───────────────────────────────▼────────────────────────────────┐
-│                        FASTAPI BACKEND                          │
-│      Resume Parsing · Job Aggregation · Matching · Auto-Apply   │
-└───────┬───────────────────────┬──────────────────────┬─────────┘
-        │                       │                       │
-┌───────▼────────┐   ┌──────────▼─────────┐   ┌────────▼────────┐
-│  LLM ENGINE     │   │  AUTOMATION LAYER    │   │  DATA LAYER     │
-│  OpenAI/Gemini  │   │  Selenium ·           │   │  PostgreSQL +   │
-│  LangChain      │   │  Playwright           │   │  Vector DB      │
-│  ATS Scoring    │   │  Multi-Platform Apply │   │                 │
-└─────────────────┘   └──────────────────────┘   └─────────────────┘
+│                   REACT + TYPESCRIPT FRONTEND                    │
+│         Job Discovery • Resume Analysis • Application Tracker     │
+└────────────────────────────┬─────────────────────────────────────┘
+                              │ REST API
+┌────────────────────────────▼─────────────────────────────────────┐
+│                       FASTAPI BACKEND                            │
+│       Resume Parsing • Job Aggregation • Intelligent Matching    │
+└────┬──────────────────┬──────────────────────┬──────────────────┘
+     │                  │                       │
+┌────▼────────┐  ┌──────▼─────────┐  ┌────────▼─────────┐
+│  LLM ENGINE  │  │ AUTOMATION     │  │ DATA LAYER       │
+│  OpenAI      │  │ Selenium       │  │ PostgreSQL       │
+│  Gemini      │  │ Playwright     │  │ Vector DB        │
+│  LangChain   │  │ Multi-Platform │  │ Job Queue        │
+└──────────────┘  └────────────────┘  └──────────────────┘
 ```
 
-**Major Features**
+**Core Features**
 
 | | | |
 |---|---|---|
-| ✅ Multi-Platform Job Aggregation | ✅ AI Resume Analysis | ✅ ATS Compatibility Checks |
-| ✅ Resume Optimization | ✅ Personalized Job Matching | ✅ Automated Application Workflows |
-| ✅ Skills & Career-Goal Based Recommendations | ✅ Vector Search for Job Matching | |
+| ✅ **Multi-Platform Aggregation** | ✅ **AI Resume Analysis** | ✅ **ATS Compatibility Scoring** |
+| ✅ **Resume Optimization** | ✅ **Personalized Job Matching** | ✅ **Autonomous Application** |
+| ✅ **Skill-Based Recommendations** | ✅ **Vector Search** | ✅ **Application Tracking** |
 
-**Tech Stack**
+**Technology Stack**
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/LLMs-000000?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenAI_/_Gemini_API-412991?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vector_Database-8B5CF6?style=flat-square"/>
-<img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white"/>
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+![Python](https://img.shields.io/badge/Python_Backend-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React_Frontend-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
 <div align="center">
 
-<sub>📸 Screenshots coming soon</sub>
-
-<br/><br/>
-
-<a href="https://github.com/Abi3017/carrier-ai"><img src="https://img.shields.io/badge/⭐_VIEW_ON_GITHUB-0f0c29?style=for-the-badge&logo=github&logoColor=white"/></a>
+[⭐ View on GitHub](https://github.com/Abi3017/carrier-ai) · [📖 Project Wiki](https://github.com/Abi3017/carrier-ai/wiki)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:5b21b6,100:24243e&height=3&width=100%"/>
-
-<!-- ============================================ -->
-<!-- OTHER PROJECTS -->
-<!-- ============================================ -->
+---
 
 ## 💼 Other Projects
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+### 💰 Money Lix — AI-Powered Personal Finance Platform
 
-### 💰 Money Lix
+**Multi-Business Financial Management with AI Insights**
 
-**AI-Powered Personal Finance Management Platform**
+An intelligent financial dashboard for freelancers and creators. Tracks income, expenses, and investments across multiple businesses with AI-driven insights and recommendations.
 
-Built for freelancers, creators, and small businesses — featuring income & expense tracking, budgeting, receivables/payables management, and multi-business support. Interactive financial dashboards deliver AI-driven insights and investment recommendations, backed by secure JWT authentication, cloud-based data management, and data export functionality.
+**Key Features**: Multi-business income/expense tracking • AI-powered financial insights • Investment recommendations • Secure JWT authentication • Cloud-based data management • Real-time dashboards
 
-**Overview**
-- Income & expense tracking with multi-business support
-- AI-driven financial insights & investment recommendations
-- Secure JWT-authenticated cloud data management
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/AI_APIs-8B5CF6?style=flat-square"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/JWT_Auth-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
+---
 
-</td>
-<td width="50%" valign="top">
+### 📰 Fake News Detection — NLP-Based Classification
 
-### 📰 Fake News Detection using NLP
+**Machine Learning Classifier for News Authenticity**
 
-**ML-Powered Fake News Classifier**
+An end-to-end NLP pipeline that classifies news articles as real or fake using text preprocessing, feature extraction, and multi-metric evaluation.
 
-A machine learning model that classifies fake and real news articles using Natural Language Processing — covering text preprocessing, feature extraction, and model training. Text vectorization uses TF-IDF and Bag of Words, with classification models evaluated on Accuracy, Precision, Recall, and F1-Score.
+**Key Features**: Text preprocessing & tokenization • TF-IDF vectorization • Bag of Words • Multi-metric evaluation (Accuracy, Precision, Recall, F1)
 
-**Overview**
-- End-to-end NLP text preprocessing pipeline
-- TF-IDF & Bag of Words vectorization
-- Multi-metric model evaluation (Accuracy, Precision, Recall, F1)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-1C3C3C?style=flat-square)
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/NLP-1C3C3C?style=flat-square"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-
-</td>
-</tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:5b21b6,100:24243e&height=3&width=100%"/>
-
-<!-- ============================================ -->
-<!-- GITHUB STATISTICS -->
-<!-- ============================================ -->
+---
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Abi3017&show_icons=true&theme=radical&hide_border=true&bg_color=0f0c29&title_color=C4B5FD&icon_color=8B5CF6&text_color=ffffff&count_private=true"/>
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Abi3017&theme=radical&hide_border=true&background=0f0c29&stroke=C4B5FD&ring=8B5CF6&fire=C4B5FD&currStreakLabel=C4B5FD"/>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Abi3017&show_icons=true&theme=radical&hide_border=true&bg_color=0f0c29&title_color=C4B5FD&icon_color=8B5CF6&text_color=ffffff&count_private=true)
 
-<br/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abi3017&layout=compact&theme=radical&hide_border=true&bg_color=0f0c29&title_color=C4B5FD&text_color=ffffff"/>
+![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=Abi3017&theme=radical&hide_border=true&background=0f0c29&stroke=C4B5FD&ring=8B5CF6&fire=C4B5FD&currStreakLabel=C4B5FD)
 
 </div>
+
+<div align="center">
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Abi3017&layout=compact&theme=radical&hide_border=true&bg_color=0f0c29&title_color=C4B5FD&text_color=ffffff)
+
+</div>
+
+---
 
 ## 📈 Contribution Activity
 
 <div align="center">
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abi3017&theme=react-dark&bg_color=0f0c29&color=C4B5FD&line=8B5CF6&point=ffffff&area=true&hide_border=true"/>
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Abi3017&theme=react-dark&bg_color=0f0c29&color=C4B5FD&line=8B5CF6&point=ffffff&area=true&hide_border=true)
+
 </div>
 
-## 🐍 Contribution Snake
+---
 
-<div align="center">
-<img width="95%" src="https://raw.githubusercontent.com/Abi3017/Abi3017/output/github-contribution-grid-snake-dark.svg"/>
-<br/>
-<sub>Generated via the <a href="https://github.com/Platane/snk">Platane/snk</a> GitHub Action — requires a one-time workflow added to your profile repo to activate.</sub>
-</div>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Abi3017&theme=radical&no-frame=true&no-bg=true&row=1&column=7"/>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:5b21b6,100:24243e&height=3&width=100%"/>
-
-<!-- ============================================ -->
-<!-- EXPERIENCE / ACHIEVEMENTS TIMELINE -->
-<!-- ============================================ -->
-
-## 🧭 Experience Timeline
-
-```
- 2022 ●───────────────────────────────────────────────────────
-      │  B.E. Computer Science & Engineering — Begins
-      │  Madha Engineering College, Chennai
-      │
- 2026 ●───────────────────────────────────────────────────────
-      │  Machine Learning Intern — GradTwin (Feb 2026 – May 2026)
-      │  Developed ML models for classification & prediction using
-      │  Python and Scikit-Learn. Performed data preprocessing,
-      │  feature engineering, and model optimization on real-world
-      │  datasets. Built interactive dashboards for business insights.
-      │
- 2026 ●───────────────────────────────────────────────────────
-      │  Final-Year B.E. Student — CSE
-      │  CGPA: 8.12 · Graduating July 2026
-      ▼
-```
-
-## 🏅 Achievements
+## 🏆 Achievements & Timeline
 
 <table width="100%">
-<tr><td width="10%" align="center">🎓</td><td>B.E. Computer Science & Engineering — Madha Engineering College, Chennai (CGPA 8.12)</td></tr>
-<tr><td align="center">🏗️</td><td>Built CareerAI, an AI-powered multi-platform job search & auto-apply system</td></tr>
-<tr><td align="center">💰</td><td>Designed Money Lix, an AI-driven personal finance platform with real-time dashboards</td></tr>
-<tr><td align="center">📰</td><td>Developed an NLP-based fake news classifier with multi-metric evaluation</td></tr>
-<tr><td align="center">🧪</td><td>Completed a Machine Learning internship at GradTwin, building classification & prediction models</td></tr>
+<tr><td width="5%" align="center">🎓</td><td><b>B.E. Computer Science & Engineering</b> — Madha Engineering College, Chennai (CGPA: 8.12)</td></tr>
+<tr><td align="center">🏗️</td><td><b>CareerAI</b> — AI-powered multi-platform job search & auto-apply system with LLM matching and browser automation</td></tr>
+<tr><td align="center">💰</td><td><b>Money Lix</b> — AI-driven personal finance platform with real-time dashboards and investment recommendations</td></tr>
+<tr><td align="center">📰</td><td><b>Fake News Detection</b> — NLP classifier with multi-metric evaluation and text preprocessing pipeline</td></tr>
+<tr><td align="center">🧪</td><td><b>ML Internship at GradTwin</b> — Built classification & prediction models with data preprocessing and feature engineering</td></tr>
+<tr><td align="center">📚</td><td><b>6+ Certifications</b> — IBM, Google, Microsoft, Forage in Data Analytics, SQL, Power BI, and AI</td></tr>
 </table>
 
-## 🗺️ Learning Roadmap
+---
 
-```
-2022 ──┬── Foundations of Computer Science & Programming
-       │
-2024 ──┼── Data Structures & Algorithms
-       ├── Python, SQL & Data Analytics Foundations
-       │
-2025 ──┼── Machine Learning & Deep Learning (TensorFlow, PyTorch)
-       ├── Data Visualization (Power BI, Tableau)
-       ├── NLP & Text Classification
-       │
-2026 ──┼── Generative AI, LLMs & RAG Pipelines
-       ├── Agentic AI & MCP
-       └── Full Stack AI Product Development
-```
-
-## 🎓 Certifications
+## 🎓 Certifications & Training
 
 <div align="center">
-<img src="https://img.shields.io/badge/Data_Analysis_with_Python-IBM_2025-5b21b6?style=for-the-badge&logo=ibm&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL_&_Relational_Databases_101-IBM_2025-5b21b6?style=for-the-badge&logo=ibm&logoColor=white"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/Data_Analytics_Job_Simulation-Forage_2025-5b21b6?style=for-the-badge&logo=forage&logoColor=white"/>
-<img src="https://img.shields.io/badge/Data_Analyst_Certification-One_Roadmap_2025-5b21b6?style=for-the-badge"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/Gemini_Academy-Google_2025-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_BI-Microsoft_2025-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+
+![IBM Data Analysis](https://img.shields.io/badge/Data_Analysis_with_Python-IBM_2025-5b21b6?style=for-the-badge&logo=ibm&logoColor=white)
+![IBM SQL](https://img.shields.io/badge/SQL_&_Relational_Databases_101-IBM_2025-5b21b6?style=for-the-badge&logo=ibm&logoColor=white)
+
+![Forage](https://img.shields.io/badge/Data_Analytics_Job_Simulation-Forage_2025-5b21b6?style=for-the-badge&logo=forage&logoColor=white)
+![One Roadmap](https://img.shields.io/badge/Data_Analyst_Certification-One_Roadmap_2025-5b21b6?style=for-the-badge)
+
+![Google Gemini](https://img.shields.io/badge/Gemini_Academy-Google_2025-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Microsoft Power BI](https://img.shields.io/badge/Power_BI_Analytics-Microsoft_2025-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:5b21b6,100:24243e&height=3&width=100%"/>
-
-<!-- ============================================ -->
-<!-- PHILOSOPHY / QUOTE / FUN FACTS -->
-<!-- ============================================ -->
+---
 
 ## 💭 Developer Philosophy
 
@@ -463,45 +396,30 @@ A machine learning model that classifies fake and real news articles using Natur
 
 > **"Turn raw data into insights, and insights into real-world impact."**
 
-I believe good AI isn't just accurate — it's useful. Every model I build and every dashboard I design is aimed at helping someone make a better decision, faster.
+I build to solve problems that matter. Every model, every dashboard, every automation is designed with one goal: help someone make a better decision, faster.
 
 </div>
 
-## ❝ Quote
-
-<div align="center">
-
-> *"Without data, you're just another person with an opinion."*
-> — W. Edwards Deming
-
-</div>
-
-## 🎲 Fun Facts
-
-<table width="100%">
-<tr><td width="10%" align="center">📊</td><td>I get genuinely excited turning a messy spreadsheet into a clean Power BI dashboard</td></tr>
-<tr><td align="center">🧩</td><td>I enjoy exploring how NLP models "understand" language, one TF-IDF vector at a time</td></tr>
-<tr><td align="center">🌍</td><td>I'm drawn to AI projects that improve accessibility for real people</td></tr>
-<tr><td align="center">☕</td><td>Best ideas usually show up mid-way through a dataset cleanup</td></tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:5b21b6,100:24243e&height=3&width=100%"/>
-
-<!-- ============================================ -->
-<!-- CONTACT / FOOTER -->
-<!-- ============================================ -->
+---
 
 ## 📬 Let's Connect
 
 <div align="center">
 
-<a href="https://github.com/Abi3017"><img src="https://img.shields.io/badge/LINKEDIN-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:abinayae380@gmail.com"><img src="https://img.shields.io/badge/GMAIL-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abinaya-elumalai-a0b3b81b5/)
+[![Email](https://img.shields.io/badge/Gmail-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abinayae380@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-View_Profile-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abi3017)
 
-<br/><br/>
+<br/>
 
 <img src="https://img.shields.io/badge/💬_OPEN_TO-Collaboration_&_Opportunities-5b21b6?style=for-the-badge&labelColor=0f0c29"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,20:1a1140,40:5b21b6,60:7c3aed,80:1a1140,100:0f0c29&height=180&section=footer"/>
+---
+
+<div align="center">
+
+*Last updated: July 2026*
+
+</div>
