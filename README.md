@@ -1,123 +1,6 @@
 <div align="center">
 
-<svg viewBox="0 0 1200 380" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" width="100%">
-  <defs>
-    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0f0c29;stop-opacity:1">
-        <animate attributeName="stop-color" values="#0f0c29;#1a1140;#0f0c29" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="50%" style="stop-color:#5b21b6;stop-opacity:0.8">
-        <animate attributeName="stop-color" values="#5b21b6;#7c3aed;#5b21b6" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" style="stop-color:#1a1140;stop-opacity:1">
-        <animate attributeName="stop-color" values="#1a1140;#0f0c29;#1a1140" dur="8s" repeatCount="indefinite"/>
-      </stop>
-    </linearGradient>
-    <radialGradient id="particleGlow">
-      <stop offset="0%" style="stop-color:#C4B5FD;stop-opacity:1"/>
-      <stop offset="100%" style="stop-color:#8B5CF6;stop-opacity:0"/>
-    </radialGradient>
-    <filter id="textGlow">
-      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
-      <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <filter id="strongGlow">
-      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
-      <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#C4B5FD;stop-opacity:1"/>
-      <stop offset="50%" style="stop-color:#DDD6FE;stop-opacity:1"/>
-      <stop offset="100%" style="stop-color:#C4B5FD;stop-opacity:1">
-        <animate attributeName="offset" values="100%;150%;100%" dur="4s" repeatCount="indefinite"/>
-      </stop>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="380" fill="url(#bgGradient)"/>
-  <g id="particles" opacity="0.6">
-    <circle cx="150" cy="80" r="3" fill="url(#particleGlow)">
-      <animate attributeName="cx" values="150;180;150" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="80;120;80" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="r" values="3;5;3" dur="6s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1050" cy="300" r="2.5" fill="url(#particleGlow)">
-      <animate attributeName="cx" values="1050;1020;1050" dur="7s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="300;260;300" dur="7s" repeatCount="indefinite"/>
-      <animate attributeName="r" values="2.5;4;2.5" dur="7s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="600" cy="50" r="2" fill="url(#particleGlow)">
-      <animate attributeName="cx" values="600;630;600" dur="5s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="50;100;50" dur="5s" repeatCount="indefinite"/>
-      <animate attributeName="r" values="2;3.5;2" dur="5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="300" cy="280" r="2.5" fill="url(#particleGlow)">
-      <animate attributeName="cx" values="300;250;300" dur="8s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="280;240;280" dur="8s" repeatCount="indefinite"/>
-      <animate attributeName="r" values="2.5;4;2.5" dur="8s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="900" cy="100" r="2" fill="url(#particleGlow)">
-      <animate attributeName="cx" values="900;950;900" dur="6.5s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="100;150;100" dur="6.5s" repeatCount="indefinite"/>
-      <animate attributeName="r" values="2;3;2" dur="6.5s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-  <g id="connections" stroke="url(#particleGlow)" stroke-width="0.5" opacity="0.3">
-    <line x1="150" y1="80" x2="600" y2="50">
-      <animate attributeName="stroke-opacity" values="0.1;0.3;0.1" dur="6s" repeatCount="indefinite"/>
-    </line>
-    <line x1="600" y1="50" x2="900" y2="100">
-      <animate attributeName="stroke-opacity" values="0.1;0.3;0.1" dur="6s" repeatCount="indefinite"/>
-    </line>
-    <line x1="900" y1="100" x2="1050" y2="300">
-      <animate attributeName="stroke-opacity" values="0.1;0.3;0.1" dur="6s" repeatCount="indefinite"/>
-    </line>
-  </g>
-  <text x="600" y="130" font-family="'Courier New', monospace" font-size="68" font-weight="bold" text-anchor="middle" fill="url(#textGradient)" filter="url(#textGlow)" opacity="0">
-    ABINAYA ELUMALAI
-    <animate attributeName="opacity" values="0;1;1" dur="1.5s" fill="forwards"/>
-  </text>
-  <text x="600" y="185" font-family="'Courier New', monospace" font-size="16" text-anchor="middle" fill="#C4B5FD" filter="url(#strongGlow)" opacity="0" letter-spacing="1">
-    AI Engineer • Full Stack Developer • ML Engineer • Data Analytics
-    <animate attributeName="opacity" values="0;0.9;0.9" dur="2s" begin="0.3s" fill="forwards"/>
-  </text>
-  <line x1="200" y1="210" x2="200" y2="210" stroke="url(#textGradient)" stroke-width="3" opacity="0">
-    <animate attributeName="x2" values="200;1000;1000" dur="1.5s" begin="0.8s" fill="forwards"/>
-    <animate attributeName="opacity" values="0;1;0.6" dur="1.5s" begin="0.8s" fill="forwards"/>
-  </line>
-  <g id="dots" opacity="0" font-family="'Courier New', monospace" font-size="24" fill="#8B5CF6" filter="url(#textGlow)">
-    <text x="1040" y="250" opacity="0">
-      •
-      <animate attributeName="opacity" values="0;1;0" dur="1.5s" repeatCount="indefinite"/>
-    </text>
-    <text x="1065" y="250" opacity="0">
-      •
-      <animate attributeName="opacity" values="0;1;0" dur="1.5s" begin="0.3s" repeatCount="indefinite"/>
-    </text>
-    <text x="1090" y="250" opacity="0">
-      •
-      <animate attributeName="opacity" values="0;1;0" dur="1.5s" begin="0.6s" repeatCount="indefinite"/>
-    </text>
-    <animate attributeName="opacity" values="0;1;1" dur="2.5s" begin="1s" fill="forwards"/>
-  </g>
-  <g stroke="#8B5CF6" stroke-width="2" fill="none" opacity="0">
-    <line x1="20" y1="20" x2="60" y2="20"/>
-    <line x1="20" y1="20" x2="20" y2="60"/>
-    <line x1="1180" y1="20" x2="1140" y2="20"/>
-    <line x1="1180" y1="20" x2="1180" y2="60"/>
-    <line x1="20" y1="360" x2="60" y2="360"/>
-    <line x1="20" y1="360" x2="20" y2="320"/>
-    <line x1="1180" y1="360" x2="1140" y2="360"/>
-    <line x1="1180" y1="360" x2="1180" y2="320"/>
-    <animate attributeName="opacity" values="0;0.5;0.5" dur="2s" begin="1.2s" fill="forwards"/>
-  </g>
-</svg>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,25:302b63,50:5b21b6,75:302b63,100:24243e&height=320&section=header&text=ABINAYA%20ELUMALAI&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20•%20Full%20Stack%20Developer%20•%20ML%20Engineer%20•%20Data%20Analyst&descAlignY=55&descSize=19&descColor=C4B5FD" width="100%"/>
 
 <br/>
 
@@ -143,6 +26,8 @@
 <img src="https://img.shields.io/github/stars/Abi3017?label=STARS&style=for-the-badge&color=5b21b6&labelColor=0f0c29"/>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=auto&height=60&section=footer&animation=twinkling"/>
 
 ---
 
@@ -189,6 +74,8 @@ philosophy:
 
 I'm a Computer Science Engineering graduate with deep expertise in **AI, Machine Learning, Data Analytics, and Full-Stack Development**. I design and ship AI-native software — from autonomous job-application agents with browser automation, to AI-powered financial platforms. I care about clean architecture, production-grade code, and systems that survive real-world chaos.
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:5b21b6,100:24243e&height=3&width=100%"/>
+
 ---
 
 ## ⚡ Current Focus
@@ -221,6 +108,8 @@ I'm a Computer Science Engineering graduate with deep expertise in **AI, Machine
 </td>
 </tr>
 </table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:5b21b6,100:24243e&height=3&width=100%"/>
 
 ---
 
@@ -287,6 +176,8 @@ I'm a Computer Science Engineering graduate with deep expertise in **AI, Machine
 </tr>
 </table>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:5b21b6,100:24243e&height=3&width=100%"/>
+
 ---
 
 ## 🛠️ Tech Stack
@@ -294,60 +185,46 @@ I'm a Computer Science Engineering graduate with deep expertise in **AI, Machine
 <div align="center">
 
 **Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+<br/><img src="https://skillicons.dev/icons?i=python,sql,typescript,c&theme=dark"/>
 
 **AI & ML Frameworks**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+<br/><img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,pandas&theme=dark"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
 
 **Data Processing & Visualization**
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Seaborn](https://img.shields.io/badge/Seaborn-1C3C3C?style=flat-square)
+<br/><img src="https://skillicons.dev/icons?i=numpy,matplotlib&theme=dark"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Seaborn-1C3C3C?style=for-the-badge"/>
 
 **Databases & Backends**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-13AA52?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+<br/><img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite&theme=dark"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
 
 **Frontend & Full Stack**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<br/><img src="https://skillicons.dev/icons?i=react,nodejs,docker,linux&theme=dark"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 
 **Automation & Web Tools**
-
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+<br/><img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:5b21b6,100:24243e&height=3&width=100%"/>
 
 ---
 
 ## 🌟 Featured Project — CareerAI
 
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=egg&color=gradient&customColorList=6,11,20&height=140&text=CareerAI&fontSize=42&fontColor=ffffff&desc=AI-Powered%20Resume%20Intelligence%20%26%20Automated%20Job%20Application%20Platform&descAlignY=75&descSize=15&animation=twinkling" width="100%"/>
 
-### 🤖 AI-Powered Multi-Platform Job Search & Auto-Apply System
-
-**STATUS**: Active Development | **TYPE**: Full Stack AI SaaS Platform
-
+<img src="https://img.shields.io/badge/STATUS-ACTIVE_DEVELOPMENT-10B981?style=for-the-badge&labelColor=0f0c29"/>
+<img src="https://img.shields.io/badge/TYPE-FULL_STACK_SAAS-5b21b6?style=for-the-badge&labelColor=0f0c29"/>
 </div>
+
+<br/>
 
 CareerAI is a production-grade, multi-user platform that unifies resume intelligence with autonomous job-application automation. It parses and analyzes resumes against ATS systems, recommends matching roles using an AI matching engine, and applies to jobs autonomously through a custom-built, per-user browser automation layer with concurrent execution.
 
@@ -387,19 +264,21 @@ CareerAI is a production-grade, multi-user platform that unifies resume intellig
 
 **Technology Stack**
 
-![Python](https://img.shields.io/badge/Python_Backend-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React_Frontend-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
 
 <div align="center">
 
 [⭐ View on GitHub](https://github.com/Abi3017/carrier-ai)
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:5b21b6,100:24243e&height=3&width=100%"/>
 
 ---
 
@@ -411,10 +290,10 @@ An intelligent financial dashboard for freelancers and creators. Tracks income, 
 
 **Key Features**: Multi-business tracking • AI-powered insights • Investment recommendations • Real-time dashboards • JWT authentication
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
 
 ---
 
@@ -424,10 +303,12 @@ An end-to-end NLP pipeline that classifies news articles as real or fake using a
 
 **Key Features**: Text preprocessing • TF-IDF vectorization • Multi-metric evaluation (Accuracy, Precision, Recall, F1) • Feature engineering
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-1C3C3C?style=flat-square)
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NLP-1C3C3C?style=flat-square"/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:5b21b6,100:24243e&height=3&width=100%"/>
 
 ---
 
@@ -435,15 +316,14 @@ An end-to-end NLP pipeline that classifies news articles as real or fake using a
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Abi3017&show_icons=true&theme=radical&hide_border=true&bg_color=0f0c29&title_color=C4B5FD&icon_color=8B5CF6&text_color=ffffff&count_private=true)
-
-![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=Abi3017&theme=radical&hide_border=true&background=0f0c29&stroke=C4B5FD&ring=8B5CF6&fire=C4B5FD&currStreakLabel=C4B5FD)
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Abi3017&show_icons=true&theme=radical&hide_border=true&bg_color=0f0c29&title_color=C4B5FD&icon_color=8B5CF6&text_color=ffffff&count_private=true"/>
+<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Abi3017&theme=radical&hide_border=true&background=0f0c29&stroke=C4B5FD&ring=8B5CF6&fire=C4B5FD&currStreakLabel=C4B5FD"/>
 
 </div>
 
 <div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Abi3017&layout=compact&theme=radical&hide_border=true&bg_color=0f0c29&title_color=C4B5FD&text_color=ffffff)
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abi3017&layout=compact&theme=radical&hide_border=true&bg_color=0f0c29&title_color=C4B5FD&text_color=ffffff"/>
 
 </div>
 
@@ -452,10 +332,18 @@ An end-to-end NLP pipeline that classifies news articles as real or fake using a
 ## 📈 Contribution Activity
 
 <div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Abi3017&theme=react-dark&bg_color=0f0c29&color=C4B5FD&line=8B5CF6&point=ffffff&area=true&hide_border=true)
-
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abi3017&theme=react-dark&bg_color=0f0c29&color=C4B5FD&line=8B5CF6&point=ffffff&area=true&hide_border=true"/>
 </div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=Abi3017&theme=radical&no-frame=true&no-bg=true&row=1&column=7"/>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:5b21b6,100:24243e&height=3&width=100%"/>
 
 ---
 
@@ -484,7 +372,7 @@ An end-to-end NLP pipeline that classifies news articles as real or fake using a
 
 ---
 
-## 🏆 Achievements
+## 🏅 Achievements
 
 <table width="100%">
 <tr><td width="10%" align="center">🎓</td><td><b>B.E. Computer Science & Engineering</b> — Madha Engineering College, Chennai (CGPA: 8.12)</td></tr>
@@ -500,16 +388,22 @@ An end-to-end NLP pipeline that classifies news articles as real or fake using a
 
 <div align="center">
 
-![IBM Data Analysis](https://img.shields.io/badge/Data_Analysis_with_Python-IBM_2025-5b21b6?style=for-the-badge&logo=ibm&logoColor=white)
-![IBM SQL](https://img.shields.io/badge/SQL_&_Relational_Databases_101-IBM_2025-5b21b6?style=for-the-badge&logo=ibm&logoColor=white)
+<img src="https://img.shields.io/badge/Data_Analysis_with_Python-IBM_2025-5b21b6?style=for-the-badge&logo=ibm&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL_&_Relational_Databases_101-IBM_2025-5b21b6?style=for-the-badge&logo=ibm&logoColor=white"/>
 
-![Forage](https://img.shields.io/badge/Data_Analytics_Job_Simulation-Forage_2025-5b21b6?style=for-the-badge&logo=forage&logoColor=white)
-![One Roadmap](https://img.shields.io/badge/Data_Analyst_Certification-One_Roadmap_2025-5b21b6?style=for-the-badge)
+<br/><br/>
 
-![Google Gemini](https://img.shields.io/badge/Gemini_Academy-Google_2025-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Microsoft Power BI](https://img.shields.io/badge/Power_BI_Analytics-Microsoft_2025-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+<img src="https://img.shields.io/badge/Data_Analytics_Job_Simulation-Forage_2025-5b21b6?style=for-the-badge&logo=forage&logoColor=white"/>
+<img src="https://img.shields.io/badge/Data_Analyst_Certification-One_Roadmap_2025-5b21b6?style=for-the-badge"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Gemini_Academy-Google_2025-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI_Analytics-Microsoft_2025-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:5b21b6,100:24243e&height=3&width=100%"/>
 
 ---
 
@@ -529,20 +423,13 @@ I engineer for reliability, maintainability, and impact. Root-cause debugging ov
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abinaya-elumalai-a0b3b81b5/)
-[![Email](https://img.shields.io/badge/Gmail-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abinayae380@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-View_Profile-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abi3017)
+<a href="https://linkedin.com/in/abinaya-elumalai-a0b3b81b5/"><img src="https://img.shields.io/badge/LINKEDIN-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:abinayae380@gmail.com"><img src="https://img.shields.io/badge/GMAIL-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/💬_OPEN_TO-Collaboration_&_Opportunities-5b21b6?style=for-the-badge&labelColor=0f0c29"/>
 
 </div>
 
----
-
-<div align="center">
-
-*Last updated: July 2026 • Graduating: July 2026*
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,25:302b63,50:5b21b6,75:302b63,100:24243e&height=180&section=footer"/>
